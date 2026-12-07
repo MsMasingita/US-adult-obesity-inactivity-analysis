@@ -1,2 +1,31 @@
 # US-adult-obesity-inactivity-analysis
 Exploratory SQL, Python, Excel, and Looker Studio analysis of U.S. Adult Obesity and Physical Inactivity trends (CDC BRFSS, 2011–2016)
+# U.S. Adult Obesity and Physical Inactivity Analysis (2011-2016)
+
+In this project, I explored state-level trends and income disparities in adult obesity and physical inactivity across the United States using CDC Behavioral Risk Factor Surveillance System (BRFSS) data from 2011 to 2016.
+
+![Dashboard Preview](reports/dashboard.png)
+
+## About the Project
+The goal of this analysis was to track how adult obesity (`Q036`) and physical inactivity (`Q047`) changed across 54 U.S. states and territories over six years, identify which states had the highest rates, and examine how both indicators vary by household income.
+
+- **Dataset:** CDC Nutrition, Physical Activity, and Obesity - BRFSS (2011-2016), covering 2,661,894 cumulative survey observations for overall adult obesity totals.
+- **Tools:** Python (pandas), SQLite, Microsoft Excel, and Looker Studio.
+
+## Main Findings
+- **Adult obesity increased steadily:** Across all 54 states and territories, the unweighted average for adult obesity rose every year from 27.59% in 2011 to 29.83% in 2016, with a six-year average of 28.75%.
+- **Physical inactivity alternated by year:** Mean physical inactivity averaged 24.73% overall, moving between higher odd years (around 25.7% to 26.3%) and lower even years (around 22.9% to 23.9%) because certain survey modules are asked every second year.
+- **Highest rates were concentrated in the South and Appalachia:** The jurisdictions with the highest six-year average adult obesity rates were Mississippi (35.50%), West Virginia (35.05%), Louisiana (34.63%), Arkansas (34.35%), and Alabama (33.70%).
+- **Rates dropped consistently as income increased:** Adults in households earning less than $15,000 had the highest average rates for both obesity (33.74%) and physical inactivity (36.47%), while adults in households earning $75,000 or more had the lowest rates (25.27% obesity and 14.22% inactivity).
+
+## Project Files
+```text
+us-adult-obesity-inactivity-analysis/
+├── data/
+│   └── clean_state_health.csv                      # Cleaned BRFSS dataset (47,338 rows)
+├── notebooks/
+│   └── us_adult_obesity_inactivity_analysis.ipynb  # Data cleaning, SQL queries, and summary tables
+├── reports/
+│   ├── dashboard.png                               # Looker Studio dashboard screenshot
+│   └── obesity_inactivity_summary.xlsx             # 3-tab Excel summary workbook
+└── README.md
