@@ -1,0 +1,35 @@
+# Dataset Documentation and Privacy Statement
+
+## Data Source and Licence
+- **Dataset:** Nutrition, Physical Activity, and Obesity - Behavioral Risk Factor Surveillance System (BRFSS)
+- **Publisher:** Centers for Disease Control and Prevention (CDC), National Center for Chronic Disease Prevention and Health Promotion
+- **Source URL:** https://data.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Behavioral/hn4x-zwk7
+- **Licence:** Public Domain / U.S. Government Open Data (CC0 1.0 Universal)
+- **Date Accessed:** November 2026
+- **Coverage:** Survey years 2011 to 2016 across 54 U.S. states and territories (`47,338` cleaned rows across 9 nutrition, physical activity, and obesity indicators)
+
+## Table Grain and Fields Used
+- **Grain:** Each row represents one state-level prevalence estimate for a specific `year`, `state_abbr`, `question_id`, `strat_category`, and `strat_group`.
+- **Aggregation Note:** Because `strat_category` splits the same population into overlapping groups (`Total`, `Gender`, `Age (years)`, `Education`, `Income`, and `Race/Ethnicity`), state and yearly summaries must filter to `strat_category = 'Total'` so respondents are not counted more than once.
+- **Columns in `data/clean_state_health.csv`:**
+  - `year` (integer): Survey year (2011 to 2016)
+  - `state_abbr` (string): Two-letter U.S. state or territory code
+  - `state_name` (string): Full U.S. state or territory name
+  - `health_class` (string): Broad health category (`Obesity / Weight Status`, `Physical Activity`, `Fruits and Vegetables`)
+  - `question_id` (string): CDC indicator code (`Q036` for adult obesity and `Q047` for physical inactivity)
+  - `question` (string): Full BRFSS survey question text
+  - `strat_category` (string): Demographic grouping dimension (`Total`, `Gender`, `Age (years)`, `Education`, `Income`, `Race/Ethnicity`)
+  - `strat_group` (string): Specific subgroup label within `strat_category`
+  - `prevalence_pct` (float): Estimated percentage of adults meeting the indicator (`Data_Value`)
+  - `low_ci` (float): Lower 95% confidence interval bound
+  - `high_ci` (float): Upper 95% confidence interval bound
+  - `sample_size` (integer): Number of survey respondents in that group
+
+## Raw Data and Reproducibility
+- To rerun the cleaning script from the raw CDC export, download the CSV from the CDC Data Portal link above and save it in `data/raw/` before running `notebooks/01_cleaning.ipynb`.
+- Because the cleaned file (`data/clean_state_health.csv`) is already stored in this folder, `notebooks/02_eda.ipynb` and `notebooks/03_analysis.ipynb` can run directly without downloading anything extra.
+
+## Ethics and Privacy Statement
+- **Personal and Sensitive Fields:** The BRFSS public dataset includes demographic breakdown fields (`Gender`, `Age (years)`, `Race/Ethnicity`, `Income`, and `Education`) along with state and territory names (`state_abbr`, `state_name`). It does not contain any direct personally identifiable information (PII) such as names, phone numbers, street addresses, ID numbers, or individual respondent IDs.
+- **Removed or Excluded Fields:** During cleaning (`src/cleaning.py`), footnote codes, raw map coordinates, and suppressed rows with missing prevalence values (`Data_Value`) were removed, leaving only standardized subgroup labels.
+- **How Published Outputs Protect Individual Privacy:** Every row in `data/clean_state_health.csv` and every number in the SQL queries, Python notebooks, Excel workbook, and Looker Studio dashboard is a state-level population percentage aggregated across large survey samples (with CDC suppression rules already applied to small sample sizes). Since no individual-level survey responses are stored or published, individuals cannot be identified directly or indirectly.
