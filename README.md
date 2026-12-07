@@ -29,3 +29,15 @@ us-adult-obesity-inactivity-analysis/
 │   ├── dashboard.png                               # Looker Studio dashboard screenshot
 │   └── obesity_inactivity_summary.xlsx             # 3-tab Excel summary workbook
 └── README.md
+
+## Project Brief (Phase 1: Ask)
+- **Stakeholder:** Director of Chronic Disease Prevention and Community Wellness at a national public health agency.
+- **Business Question:** How did adult obesity (`Q036`) and physical inactivity (`Q047`) change across U.S. states and income groups between 2011 and 2016, and where should preventive health grant funding go first?
+- **Decision Informed:** Deciding which states and lower-income communities should receive priority funding for annual community fitness and nutrition grants.
+- **Analytical Questions:**
+  1. How did mean adult obesity (`Q036`) and physical inactivity (`Q047`) change year-over-year from 2011 to 2016?
+  2. How wide is the prevalence gap between adult obesity and physical inactivity, and did that gap widen between 2011 and 2016?
+  3. How strongly does state-level physical inactivity correlate with adult obesity prevalence?
+  4. How do adult obesity and physical inactivity rates differ across household income brackets?
+  5. Which states recorded the highest six-year average rates and sharpest annual increases in adult obesity?
+- **Success Criteria:** Set up a reproducible cleaning, SQL, and Python workflow with logged quality checks, test key patterns for statistical significance (p < 0.05), and pinpoint the top 5 highest-need states and income groups for grant funding.
