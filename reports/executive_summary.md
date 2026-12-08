@@ -17,7 +17,7 @@ I started by checking and cleaning the raw CDC BRFSS dataset in Python using `pa
 
 ## Recommendations
 * **Focus prevention grants on the five highest-burden states.** State and federal health agencies should prioritize funding for community health programs in Mississippi, West Virginia, Louisiana, Arkansas, and Alabama, which recorded the highest six-year average obesity rates and stayed above 35% in 2016.
-* **Include lower-income neighborhoods as a fairness priority.** Alongside focusing on high-burden states, local governments should direct funding toward safe walking paths, public parks, and free community fitness programs in neighborhoods where households earn under $25,000 a year, so lower-income residents have equal access to prevention programs.
+* **Prioritize prevention programs for lower-income populations.** Alongside focusing on high-burden states, health agencies should prioritize support for adults in household income brackets below $25,000 a year. Specific program locations should be selected using additional local data on neighborhood income, access to healthy food, safe recreational spaces, and existing health services.          
 * **Combine physical activity programs with affordable food access.** Community health initiatives should pair local exercise programs with healthy food vouchers and nutrition workshops so residents get support on both diet and physical activity at the same time.
 
 ## Data Limitations
