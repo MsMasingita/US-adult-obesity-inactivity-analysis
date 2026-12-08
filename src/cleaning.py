@@ -57,11 +57,12 @@ def clean_data(df_raw):
     df = df.drop_duplicates().copy()
     cleaning_log.append(f"Checked duplicates: removed {dups} duplicate rows.")
 
-    missing_before = df["Data_Value"].isna().sum()
+    rows_before = len(df)
     df = df.dropna(subset=["Data_Value", "Sample_Size"]).copy()
+    dropped_missing = rows_before - len(df)
     df["Sample_Size"] = df["Sample_Size"].astype(int)
     cleaning_log.append(
-        f"Dropped {missing_before:,} rows with missing Data_Value (insufficient sample size)."
+        f"Dropped {dropped_missing:,} rows with missing Data_Value or Sample_Size."
     )
 
     invalid_pct = ((df["Data_Value"] < 0) | (df["Data_Value"] > 100)).sum()
