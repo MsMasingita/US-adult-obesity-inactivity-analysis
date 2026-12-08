@@ -27,7 +27,7 @@ GROUP BY year
 ORDER BY year;
 
 
--- Query 3: States exceeding 33% adult obesity in 2016 (uses GROUP BY with HAVING)
+-- Query 3: Geographic areas exceeding 33% adult obesity in 2016 (uses GROUP BY with HAVING)
 SELECT
     state_name,
     state_abbr,
