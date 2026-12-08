@@ -4,7 +4,7 @@ SELECT
     i.health_class,
     i.question,
     COUNT(*) AS total_records,
-    COUNT(DISTINCT m.state_abbr) AS states_covered
+    COUNT(DISTINCT m.state_abbr) AS geographic_areas_covered
 FROM state_health_metrics m
 INNER JOIN survey_indicators i
     ON m.question_id = i.question_id
