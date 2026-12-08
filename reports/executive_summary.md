@@ -1,4 +1,4 @@
-# Executive Summary: U.S. Adult Obesity, Physical Inactivity, and Income Gaps (2011–2016)
+# Executive Summary: U.S. Adult Obesity, Physical Inactivity, and Income Gaps (2011-2016)
 
 **Prepared by:** Louisa Mkhabela  
 **Data Source:** CDC Behavioral Risk Factor Surveillance System (BRFSS), 2011–2016  
