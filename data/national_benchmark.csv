@@ -1,0 +1,1009 @@
+year,state_abbr,state_name,health_class,question_id,question,strat_category,strat_group,prevalence_pct,low_ci,high_ci,sample_size
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Female,27.4,27.0,27.7,257190
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Asian,9.7,8.5,11.2,8252
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Male,28.0,27.6,28.4,185040
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Total,Total,28.9,28.6,29.1,398316
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Asian,10.2,9.0,11.4,8324
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Female,27.9,27.6,28.3,266452
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Male,21.7,21.3,22.1,188835
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Other,24.3,20.8,28.2,1691
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Female,25.6,25.3,26.0,265596
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$15,000 - $24,999",31.3,30.6,32.0,74049
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Male,27.8,27.4,28.2,191988
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Female,27.1,26.8,27.5,278712
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Less than high school,32.4,31.5,33.3,41022
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,High school graduate,29.7,29.2,30.2,138994
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Some college or technical school,28.6,28.1,29.1,127160
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,College graduate,20.6,20.2,21.0,162648
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),18 - 24,15.2,14.4,16.0,20732
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),25 - 34,25.9,25.2,26.7,44490
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),35 - 44,29.9,29.2,30.6,60254
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),45 - 54,32.6,32.0,33.2,86169
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),55 - 64,32.6,32.0,33.2,107279
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),65 or older,25.3,24.9,25.7,151776
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"Less than $15,000",32.3,31.4,33.2,49598
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$25,000 - $34,999",29.5,28.7,30.4,48943
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$35,000 - $49,999",28.7,27.9,29.4,61354
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$50,000 - $74,999",28.4,27.7,29.1,64688
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$75,000 or greater",22.8,22.3,23.3,110120
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,Data not reported,23.2,22.5,23.9,61948
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic White,26.2,25.9,26.5,371669
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic Black,37.3,36.4,38.3,38116
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hispanic,30.1,29.1,31.1,28889
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Asian,8.7,7.5,10.1,8355
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hawaiian/Pacific Islander,25.0,20.0,30.7,892
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,American Indian/Alaska Native,35.4,33.0,37.9,6649
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,2 or more races,30.3,28.2,32.6,8412
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Other,21.9,18.9,25.3,2670
+2011,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Total,Total,27.4,27.2,27.7,470700
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Male,42.1,41.6,42.5,191914
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Female,29.4,29.1,29.8,278617
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Less than high school,35.3,34.4,36.3,41011
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,High school graduate,35.9,35.3,36.4,138961
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Some college or technical school,35.1,34.5,35.6,127112
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,College graduate,36.8,36.4,37.3,162572
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),18 - 24,26.3,25.2,27.3,20703
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),25 - 34,34.0,33.2,34.8,44407
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),35 - 44,37.0,36.2,37.7,59974
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),45 - 54,37.0,36.4,37.6,85743
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),55 - 64,38.6,38.0,39.2,104938
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),65 or older,39.5,39.0,39.9,151748
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"Less than $15,000",31.6,30.7,32.6,49576
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$15,000 - $24,999",34.5,33.8,35.2,74022
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$25,000 - $34,999",35.5,34.6,36.4,48923
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$35,000 - $49,999",37.1,36.3,37.9,61329
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$50,000 - $74,999",37.5,36.8,38.3,64664
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$75,000 or greater",38.3,37.8,38.9,110079
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,Data not reported,33.4,32.6,34.2,61938
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic White,35.7,35.4,36.0,371552
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic Black,34.6,33.7,35.6,38110
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hispanic,38.8,37.7,39.8,28873
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Asian,30.5,28.7,32.4,8350
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hawaiian/Pacific Islander,33.0,26.8,39.8,892
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,American Indian/Alaska Native,34.6,32.1,37.2,6633
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,2 or more races,34.0,31.6,36.4,8405
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Other,36.4,32.7,40.3,2669
+2011,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Total,Total,35.8,35.5,36.1,470531
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,College graduate,28.5,28.0,28.9,163026
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),65 or older,28.5,28.1,29.0,144904
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$75,000 or greater",31.2,30.7,31.8,109918
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Other,31.7,27.8,35.7,2571
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Gender,Female,33.2,32.9,33.6,282963
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Asian,33.9,31.9,35.9,8120
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),55 - 64,35.8,35.2,36.3,107884
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$50,000 - $74,999",36.0,35.2,36.7,64546
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Hispanic,37.0,36.0,38.0,29288
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Non-Hispanic White,37.4,37.1,37.7,368134
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,Some college or technical school,37.5,37.0,38.1,126568
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Hawaiian/Pacific Islander,37.6,31.0,44.8,854
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$35,000 - $49,999",38.1,37.2,38.9,60850
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Total,Total,37.7,37.4,38.0,465274
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$25,000 - $34,999",38.5,37.6,39.5,48190
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,Data not reported,38.8,37.9,39.7,61217
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),45 - 54,39.3,38.7,39.9,86101
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),25 - 34,39.9,39.0,40.7,45386
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),35 - 44,39.9,39.2,40.7,60508
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,American Indian/Alaska Native,40.8,38.3,43.5,6383
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,2 or more races,41.0,38.6,43.5,8263
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Non-Hispanic Black,41.5,40.5,42.5,36681
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$15,000 - $24,999",41.9,41.1,42.7,72338
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Gender,Male,42.4,41.9,42.8,182311
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,High school graduate,42.6,42.1,43.2,135322
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),18 - 24,43.9,42.7,45.0,20491
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,Less than high school,44.5,43.5,45.5,39388
+2011,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"Less than $15,000",45.3,44.3,46.3,48215
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Gender,Male,25.8,25.3,26.2,179886
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Gender,Female,19.6,19.2,19.9,278724
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,Less than high school,31.5,30.6,32.4,38090
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,High school graduate,27.5,27.0,28.0,132797
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,Some college or technical school,20.9,20.4,21.4,125201
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,College graduate,14.1,13.7,14.4,161620
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),18 - 24,31.3,30.2,32.4,20341
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),25 - 34,23.0,22.3,23.8,45188
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),35 - 44,21.2,20.6,21.8,60187
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),45 - 54,21.2,20.7,21.8,85484
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),55 - 64,20.2,19.7,20.7,106861
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),65 or older,20.6,20.2,21.0,140549
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"Less than $15,000",32.4,31.5,33.4,47217
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$15,000 - $24,999",27.9,27.2,28.6,71072
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$25,000 - $34,999",24.3,23.4,25.1,47556
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$35,000 - $49,999",21.5,20.7,22.2,60318
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$50,000 - $74,999",18.6,18.0,19.3,64146
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$75,000 or greater",15.0,14.5,15.4,109331
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,Data not reported,25.9,25.1,26.7,58970
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Non-Hispanic White,20.6,20.4,20.9,362910
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Non-Hispanic Black,35.9,34.9,36.9,36326
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Hispanic,22.4,21.5,23.4,28779
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Asian,17.6,16.0,19.2,7953
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Hawaiian/Pacific Islander,25.9,20.2,32.5,841
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,American Indian/Alaska Native,27.0,24.6,29.5,6289
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,2 or more races,23.2,21.1,25.4,8197
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Other,20.9,17.6,24.7,2524
+2011,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Total,Total,22.6,22.3,22.8,458610
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Male,53.1,52.6,53.5,180319
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Female,50.2,49.8,50.6,277769
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Less than high school,39.2,38.2,40.2,39157
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,High school graduate,47.5,46.9,48.1,133444
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Some college or technical school,53.8,53.2,54.4,124465
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,College graduate,60.7,60.2,61.1,160123
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),18 - 24,56.8,55.7,58.0,20296
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),25 - 34,49.8,49.0,50.7,44722
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),35 - 44,49.8,49.0,50.5,59537
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),45 - 54,51.1,50.4,51.7,84843
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),55 - 64,50.9,50.3,51.5,104475
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),65 or older,52.7,52.2,53.2,144215
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"Less than $15,000",43.1,42.1,44.1,47499
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$15,000 - $24,999",45.1,44.3,45.8,71203
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$25,000 - $34,999",48.7,47.7,49.7,47468
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$35,000 - $49,999",51.6,50.7,52.4,60048
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$50,000 - $74,999",54.3,53.5,55.0,63628
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$75,000 or greater",60.8,60.2,61.4,108426
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,Data not reported,49.1,48.3,50.0,59816
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic White,53.9,53.6,54.2,362476
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic Black,45.5,44.5,46.5,36227
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hispanic,45.8,44.7,46.9,28991
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Asian,50.0,47.9,52.1,8024
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hawaiian/Pacific Islander,54.1,47.2,60.9,852
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,American Indian/Alaska Native,51.1,48.4,53.8,6295
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Total,Total,51.6,51.3,51.9,458088
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$35,000 - $49,999",27.8,27.1,28.6,61088
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,2 or more races,55.9,53.3,58.4,8130
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,Data not reported,28.3,27.4,29.1,63650
+2011,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Other,50.5,46.4,54.7,2518
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Gender,Male,23.4,23.0,23.8,178620
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Gender,Female,17.9,17.6,18.2,275101
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,Less than high school,12.0,11.3,12.8,38549
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,High school graduate,17.0,16.6,17.5,131965
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,Some college or technical school,22.2,21.7,22.7,123318
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,College graduate,27.4,26.9,27.8,159030
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),18 - 24,30.7,29.7,31.9,20039
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),25 - 34,23.0,22.3,23.7,44357
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),35 - 44,20.4,19.8,21.0,59066
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),45 - 54,18.7,18.2,19.2,84189
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),55 - 64,17.1,16.7,17.6,103704
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),65 or older,15.9,15.6,16.3,142366
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic White,29.0,28.7,29.3,370825
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"Less than $15,000",15.6,14.8,16.5,46892
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$15,000 - $24,999",15.6,15.0,16.3,70445
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$25,000 - $34,999",18.4,17.6,19.2,47056
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$35,000 - $49,999",19.2,18.6,19.9,59633
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$50,000 - $74,999",21.6,21.0,22.3,63240
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$75,000 or greater",27.4,26.9,28.0,107839
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,Data not reported,19.6,18.8,20.4,58616
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic White,20.7,20.4,21.0,359256
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic Black,21.2,20.3,22.2,35802
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hispanic,18.4,17.6,19.3,28660
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Asian,21.2,19.4,23.1,7950
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),45 - 54,31.0,30.4,31.5,84410
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hawaiian/Pacific Islander,26.8,21.2,33.2,844
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,American Indian/Alaska Native,22.0,19.8,24.3,6204
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,2 or more races,26.5,24.3,28.9,8065
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Other,23.8,20.1,27.9,2476
+2011,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Total,Total,20.6,20.3,20.8,453721
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Male,33.8,33.3,34.2,179206
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Female,29.9,29.6,30.3,275688
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Less than high school,25.3,24.4,26.2,38860
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,High school graduate,30.3,29.8,30.9,132399
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Some college or technical school,32.9,32.4,33.4,123606
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,College graduate,35.8,35.3,36.2,159141
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),18 - 24,35.0,33.9,36.2,20171
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),25 - 34,27.1,26.3,27.8,44439
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),35 - 44,27.7,27.1,28.4,59208
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),55 - 64,32.9,32.3,33.4,103881
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),35 - 44,24.3,23.7,25.0,61125
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),65 or older,38.3,37.8,38.7,142785
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"Less than $15,000",27.4,26.5,28.3,47188
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$15,000 - $24,999",27.8,27.1,28.5,70661
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$25,000 - $34,999",30.8,29.9,31.7,47136
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$35,000 - $49,999",32.0,31.3,32.8,59659
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$50,000 - $74,999",32.9,32.2,33.6,63258
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$75,000 or greater",36.0,35.5,36.6,107883
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,Data not reported,31.8,31.0,32.7,59109
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic White,33.8,33.5,34.1,359856
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic Black,27.2,26.2,28.1,35983
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hispanic,26.4,25.5,27.4,28860
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Asian,27.6,25.8,29.4,7979
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hawaiian/Pacific Islander,32.0,26.3,38.3,846
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,American Indian/Alaska Native,36.5,33.9,39.1,6257
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),45 - 54,26.1,25.6,26.7,87083
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,2 or more races,34.6,32.2,37.0,8086
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Other,33.2,29.3,37.4,2499
+2011,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Total,Total,31.8,31.5,32.1,454894
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Gender,Male,34.4,34.0,34.9,184065
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,Some college or technical school,31.7,31.2,32.2,127184
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,College graduate,36.6,36.1,37.0,163347
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),18 - 24,44.1,42.9,45.2,20559
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),25 - 34,34.6,33.7,35.4,45343
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),35 - 44,29.3,28.7,30.0,60482
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),45 - 54,26.1,25.6,26.7,86244
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),55 - 64,24.0,23.5,24.5,108442
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),65 or older,21.7,21.3,22.1,148242
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"Less than $15,000",23.8,22.9,24.7,48816
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$15,000 - $24,999",24.2,23.5,24.9,72819
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$25,000 - $34,999",26.6,25.8,27.5,48439
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Total,Total,25.4,25.2,25.7,475078
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$50,000 - $74,999",30.9,30.2,31.6,64632
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$75,000 or greater",36.9,36.3,37.4,109868
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic Black,31.6,30.6,32.6,37398
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hispanic,27.3,26.3,28.3,29402
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Asian,31.7,29.8,33.7,8173
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hawaiian/Pacific Islander,38.8,32.3,45.6,868
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,American Indian/Alaska Native,31.2,28.7,33.7,6463
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Total,Total,29.3,29.1,29.6,469312
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Other,34.9,31.0,39.0,2614
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,High school graduate,25.2,24.6,25.7,137092
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Gender,Female,24.5,24.1,24.8,285247
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,Less than high school,20.0,19.2,20.9,40638
+2011,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,2 or more races,35.4,33.0,38.0,8366
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Male,23.9,23.5,24.3,186317
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Female,26.9,26.5,27.2,288761
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Less than high school,39.0,38.1,40.0,41442
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,High school graduate,30.7,30.2,31.2,139006
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Some college or technical school,22.7,22.3,23.1,128674
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,College graduate,14.8,14.5,15.2,164849
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),18 - 24,16.9,16.0,17.8,20923
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),25 - 34,22.1,21.4,22.8,45883
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),55 - 64,28.1,27.5,28.6,109526
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),65 or older,33.0,32.5,33.5,150538
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"Less than $15,000",34.2,33.3,35.1,49590
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$15,000 - $24,999",33.3,32.5,34.0,73792
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$25,000 - $34,999",29.5,28.7,30.4,48984
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$35,000 - $49,999",25.2,24.4,25.9,61604
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$50,000 - $74,999",21.6,21.0,22.2,65153
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$75,000 or greater",15.2,14.8,15.7,110682
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,Data not reported,28.2,27.5,28.9,65273
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic White,23.9,23.6,24.1,374997
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic Black,30.0,29.1,30.9,37984
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hispanic,29.9,29.0,30.9,29846
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Asian,22.7,21.0,24.4,8288
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hawaiian/Pacific Islander,26.1,20.5,32.6,876
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,American Indian/Alaska Native,28.3,26.0,30.8,6577
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,2 or more races,22.9,20.9,25.1,8462
+2011,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Other,25.7,22.5,29.2,2676
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Less than high school,32.9,31.9,33.8,37655
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,High school graduate,29.9,29.4,30.4,130030
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Some college or technical school,28.7,28.1,29.2,120032
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,College graduate,21.2,20.9,21.6,153786
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),18 - 24,15.0,14.3,15.8,22549
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),25 - 34,25.6,24.9,26.4,42942
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),35 - 44,31.3,30.6,32.0,55173
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),45 - 54,32.4,31.7,33.0,78037
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),55 - 64,33.3,32.7,33.9,96513
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),65 or older,25.8,25.4,26.3,144296
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"Less than $15,000",33.1,32.2,34.0,46419
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$15,000 - $24,999",31.6,30.8,32.3,69410
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$25,000 - $34,999",29.2,28.3,30.2,44721
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$35,000 - $49,999",28.5,27.7,29.2,57017
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$50,000 - $74,999",28.9,28.2,29.6,61143
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$75,000 or greater",23.4,22.9,23.9,107562
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,Data not reported,22.9,22.2,23.6,55958
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic White,26.5,26.2,26.7,345659
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic Black,37.7,36.8,38.7,37713
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hispanic,30.3,29.3,31.3,26522
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hawaiian/Pacific Islander,25.8,21.0,31.4,950
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,American Indian/Alaska Native,33.7,31.4,36.1,6543
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,2 or more races,29.7,27.6,31.9,8459
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Other,24.2,21.5,27.1,2956
+2012,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Total,Total,27.7,27.4,28.0,442230
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Total,Total,35.7,35.4,36.0,442230
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),45 - 54,37.6,36.9,38.3,78037
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),55 - 64,38.1,37.5,38.8,96513
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),65 or older,39.5,39.0,40.1,144296
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"Less than $15,000",30.3,29.4,31.2,46419
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$15,000 - $24,999",33.9,33.2,34.7,69410
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$25,000 - $34,999",36.6,35.6,37.5,44721
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$35,000 - $49,999",37.8,37.0,38.7,57017
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$50,000 - $74,999",37.7,36.9,38.5,61143
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$75,000 or greater",38.3,37.7,38.9,107562
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,Data not reported,32.9,32.0,33.8,55958
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic White,36.0,35.7,36.3,345659
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic Black,34.0,33.0,35.0,37713
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hispanic,38.1,37.0,39.2,26522
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Asian,30.0,27.9,32.1,8252
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hawaiian/Pacific Islander,35.3,29.9,41.1,950
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,American Indian/Alaska Native,35.2,32.7,37.8,6543
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,2 or more races,33.1,30.9,35.3,8459
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Other,35.4,32.1,38.8,2956
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Male,41.9,41.4,42.3,185040
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Female,29.6,29.2,30.0,257190
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Less than high school,34.9,33.9,35.9,37655
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,High school graduate,36.0,35.5,36.6,130030
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Some college or technical school,35.1,34.6,35.7,120032
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,College graduate,36.7,36.2,37.1,153786
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),18 - 24,25.0,24.1,26.0,22549
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),25 - 34,34.4,33.6,35.3,42942
+2012,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),35 - 44,36.8,36.1,37.6,55173
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Total,Total,23.3,23.0,23.6,465777
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Male,21.2,20.8,21.6,187835
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Female,25.3,24.9,25.6,277942
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Less than high school,39.8,38.8,40.8,40397
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,High school graduate,28.4,27.9,28.9,136751
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Some college or technical school,19.8,19.4,20.2,126123
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,College graduate,12.2,11.9,12.5,160675
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),18 - 24,14.7,13.9,15.5,23971
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),25 - 34,19.0,18.3,19.7,46361
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),35 - 44,21.4,20.8,22.1,58188
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),45 - 54,23.9,23.3,24.6,81771
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),55 - 64,26.7,26.2,27.3,101117
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),65 or older,31.5,31.0,32.0,149868
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"Less than $15,000",35.8,34.9,36.7,48662
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$15,000 - $24,999",32.0,31.2,32.7,72406
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$25,000 - $34,999",26.6,25.7,27.5,46454
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$35,000 - $49,999",22.1,21.4,22.8,59062
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$50,000 - $74,999",18.4,17.8,19.1,63329
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$75,000 or greater",11.8,11.4,12.1,110940
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,Data not reported,27.2,26.5,28.0,64924
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic White,21.2,21.0,21.5,362003
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic Black,27.8,26.9,28.6,39978
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hispanic,29.2,28.2,30.2,29086
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Asian,20.5,18.7,22.4,8708
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hawaiian/Pacific Islander,17.6,14.0,22.0,1000
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,American Indian/Alaska Native,29.0,26.7,31.3,6871
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,2 or more races,22.0,20.0,24.0,8792
+2012,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Other,24.4,21.6,27.4,3186
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Total,Total,28.3,28.0,28.6,457487
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Male,28.3,27.9,28.7,194211
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Female,28.3,27.9,28.7,263276
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Less than high school,34.1,33.2,35.1,37398
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,High school graduate,30.7,30.2,31.2,133402
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Some college or technical school,29.6,29.1,30.1,125709
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,College graduate,20.9,20.5,21.3,160091
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),18 - 24,15.4,14.6,16.1,24785
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),25 - 34,26.4,25.6,27.1,45270
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),35 - 44,31.7,31.0,32.5,55422
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),45 - 54,33.3,32.6,34.0,78259
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),55 - 64,33.5,32.9,34.1,101611
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),65 or older,26.5,26.0,26.9,152140
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"Less than $15,000",33.6,32.7,34.6,46889
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$15,000 - $24,999",32.3,31.5,33.0,71389
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$25,000 - $34,999",29.8,29.0,30.7,46125
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$35,000 - $49,999",30.0,29.2,30.8,58655
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$50,000 - $74,999",28.8,28.1,29.5,62562
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$75,000 or greater",23.9,23.4,24.4,111798
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,Data not reported,24.4,23.7,25.1,60069
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic White,27.1,26.8,27.3,358345
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic Black,37.8,36.8,38.7,36815
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hispanic,31.5,30.5,32.5,27737
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Asian,9.6,8.4,10.9,8394
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hawaiian/Pacific Islander,30.1,24.3,36.5,834
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,American Indian/Alaska Native,34.9,32.4,37.4,7291
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,2 or more races,31.7,29.3,34.2,8475
+2013,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Other,24.8,21.8,28.1,2446
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Total,Total,35.5,35.2,35.8,457487
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Male,41.7,41.2,42.1,194211
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Female,29.3,28.9,29.7,263276
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Less than high school,34.9,33.9,35.9,37398
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,High school graduate,35.3,34.8,35.8,133402
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Some college or technical school,34.9,34.3,35.4,125709
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,College graduate,36.9,36.4,37.3,160091
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),18 - 24,25.8,24.9,26.7,24785
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),25 - 34,33.7,33.0,34.5,45270
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),35 - 44,36.3,35.5,37.1,55422
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),45 - 54,37.0,36.3,37.7,78259
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),55 - 64,38.0,37.4,38.7,101611
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),65 or older,39.5,38.9,40.0,152140
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"Less than $15,000",30.7,29.7,31.6,46889
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$15,000 - $24,999",34.3,33.5,35.0,71389
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$25,000 - $34,999",35.9,35.0,36.9,46125
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$35,000 - $49,999",36.7,35.9,37.5,58655
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$50,000 - $74,999",37.8,37.0,38.5,62562
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$75,000 or greater",37.9,37.3,38.5,111798
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,Data not reported,32.7,31.9,33.5,60069
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic White,35.8,35.5,36.1,358345
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic Black,34.9,34.0,35.9,36815
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hispanic,37.1,36.0,38.1,27737
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Asian,30.6,28.6,32.6,8394
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hawaiian/Pacific Islander,32.7,26.6,39.4,834
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,American Indian/Alaska Native,33.2,30.8,35.7,7291
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,2 or more races,31.3,29.1,33.7,8475
+2013,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Other,36.6,32.8,40.6,2446
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$25,000 - $34,999",39.9,39.0,40.9,44410
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),35 - 44,40.2,39.4,41.0,54266
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,High school graduate,42.8,42.2,43.3,126432
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,American Indian/Alaska Native,43.4,40.6,46.1,6840
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Non-Hispanic White,38.6,38.2,38.9,348077
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$15,000 - $24,999",41.1,40.3,41.9,68382
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),25 - 34,40.2,39.4,41.1,44470
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,Less than high school,43.6,42.5,44.6,35384
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Hispanic,36.2,35.2,37.3,27400
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Asian,36.8,34.7,39.0,7961
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"Less than $15,000",45.5,44.5,46.6,44695
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Hawaiian/Pacific Islander,38.4,31.8,45.5,785
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),55 - 64,36.9,36.3,37.5,100241
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),65 or older,30.7,30.2,31.2,144094
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Gender,Male,43.2,42.8,43.7,180492
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$75,000 or greater",33.9,33.3,34.5,109587
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,Data not reported,40.0,39.1,40.8,57910
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$50,000 - $74,999",37.1,36.4,37.9,61166
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),18 - 24,44.6,43.5,45.7,23592
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Total,Total,38.5,38.2,38.8,442993
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$35,000 - $49,999",37.8,36.9,38.6,56843
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,Some college or technical school,38.6,38.1,39.2,122514
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),45 - 54,40.7,40.0,41.4,76330
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,2 or more races,38.3,35.8,40.9,8230
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Other,34.2,30.4,38.2,2293
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Non-Hispanic Black,41.8,40.8,42.8,34367
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,College graduate,31.1,30.6,31.5,157638
+2013,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Gender,Female,34.2,33.8,34.6,262501
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Non-Hispanic Black,35.1,34.2,36.1,33779
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Hispanic,22.5,21.5,23.4,26788
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$25,000 - $34,999",24.5,23.7,25.4,43623
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Total,Total,22.4,22.2,22.7,434803
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Gender,Male,25.6,25.1,26.0,177455
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Gender,Female,19.5,19.2,19.9,257348
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,Less than high school,30.8,29.9,31.8,34012
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,High school graduate,28.1,27.6,28.6,123464
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,Some college or technical school,20.9,20.5,21.4,120566
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,College graduate,13.7,13.3,14.0,155796
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),18 - 24,30.7,29.7,31.7,23265
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),25 - 34,22.3,21.6,23.0,43970
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),35 - 44,20.7,20.1,21.4,53803
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),45 - 54,21.7,21.1,22.3,75481
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),55 - 64,20.5,20.0,21.1,98895
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),65 or older,20.8,20.4,21.3,139389
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"Less than $15,000",32.5,31.6,33.5,43477
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$15,000 - $24,999",27.1,26.4,27.8,66919
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Other,20.6,17.3,24.4,2232
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$50,000 - $74,999",18.9,18.2,19.5,60556
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$75,000 or greater",14.9,14.4,15.3,108600
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,Data not reported,26.6,25.8,27.4,55474
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Non-Hispanic White,20.4,20.1,20.7,341848
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$35,000 - $49,999",21.6,20.9,22.4,56154
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,American Indian/Alaska Native,28.5,26.0,31.2,6724
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,2 or more races,19.5,17.6,21.5,8084
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Asian,19.0,17.2,20.9,7799
+2013,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Hawaiian/Pacific Islander,20.4,16.0,25.7,754
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Less than high school,40.6,39.6,41.7,36730
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$25,000 - $34,999",46.1,45.2,47.1,43540
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$35,000 - $49,999",50.0,49.1,50.9,55742
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$50,000 - $74,999",53.8,53.0,54.6,59948
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$75,000 or greater",59.0,58.4,59.6,107294
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,Data not reported,47.7,46.8,48.6,55837
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Female,48.8,48.4,49.3,255880
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Less than high school,37.5,36.4,38.5,34820
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,High school graduate,46.4,45.8,47.0,123784
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Some college or technical school,52.3,51.7,52.9,119644
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,College graduate,58.8,58.3,59.3,153963
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),18 - 24,54.2,53.1,55.3,22988
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),25 - 34,48.6,47.8,49.4,43340
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),35 - 44,48.6,47.7,49.4,52690
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),45 - 54,49.2,48.5,49.9,74689
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hawaiian/Pacific Islander,37.4,30.8,44.5,773
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),55 - 64,49.3,48.7,50.0,96906
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),65 or older,52.0,51.4,52.5,142468
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"Less than $15,000",41.1,40.1,42.2,43734
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$15,000 - $24,999",43.4,42.6,44.2,66986
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Total,Total,50.2,49.9,50.5,433081
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Male,51.6,51.1,52.1,177201
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic White,52.8,52.5,53.1,340809
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic Black,44.2,43.2,45.2,33536
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hispanic,43.9,42.7,45.0,26798
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Asian,47.1,44.8,49.3,7748
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hawaiian/Pacific Islander,51.0,44.0,58.0,750
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,American Indian/Alaska Native,51.0,48.2,53.8,6672
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,2 or more races,53.7,51.0,56.4,8069
+2013,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Other,52.1,48.0,56.2,2226
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),45 - 54,29.8,29.1,30.4,74192
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hispanic,18.2,17.3,19.1,26494
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Asian,20.2,18.5,22.0,7678
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hawaiian/Pacific Islander,23.9,18.6,30.2,744
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,American Indian/Alaska Native,21.4,19.1,23.9,6586
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,2 or more races,25.4,23.1,27.9,7975
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Other,22.6,19.3,26.2,2189
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Total,Total,20.2,19.9,20.4,428975
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Gender,Male,23.0,22.6,23.4,175508
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Gender,Female,17.5,17.2,17.8,253467
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,Less than high school,11.3,10.6,12.0,34343
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,High school graduate,16.9,16.5,17.4,122388
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,Some college or technical school,21.8,21.3,22.4,118506
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,College graduate,26.5,26.0,26.9,152902
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Total,Total,26.3,26.0,26.6,450093
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),18 - 24,30.9,29.9,32.0,22735
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),25 - 34,22.6,21.9,23.3,42933
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),35 - 44,19.8,19.1,20.4,52294
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),45 - 54,18.5,17.9,19.0,74177
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),55 - 64,16.5,16.0,17.0,96167
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),65 or older,16.0,15.6,16.4,140669
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"Less than $15,000",14.1,13.4,14.9,43173
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$15,000 - $24,999",16.0,15.3,16.6,66265
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$25,000 - $34,999",16.9,16.1,17.7,43118
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$35,000 - $49,999",19.7,19.0,20.5,55344
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$50,000 - $74,999",22.1,21.4,22.8,59562
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$75,000 or greater",26.3,25.8,26.8,106694
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,Data not reported,18.8,18.1,19.5,54819
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hispanic,28.3,27.3,29.3,27312
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic White,20.4,20.2,20.7,337770
+2013,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic Black,20.4,19.5,21.3,33184
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,2 or more races,34.5,32.0,37.1,8003
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Other,33.3,29.7,37.2,2212
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Total,Total,31.2,30.9,31.4,429607
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Male,33.0,32.5,33.4,175853
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Female,29.5,29.1,29.8,253754
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Less than high school,23.8,22.9,24.8,34555
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,High school graduate,29.8,29.3,30.4,122740
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Some college or technical school,32.6,32.0,33.1,118607
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,College graduate,35.0,34.5,35.5,152846
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),18 - 24,32.7,31.7,33.8,22746
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),25 - 34,26.8,26.0,27.5,42950
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),35 - 44,27.8,27.1,28.6,52332
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Asian,33.0,31.0,35.1,7904
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),55 - 64,31.9,31.2,32.5,96318
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),65 or older,37.7,37.2,38.2,141069
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"Less than $15,000",26.3,25.3,27.2,43377
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$15,000 - $24,999",27.1,26.4,27.8,66456
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$25,000 - $34,999",29.3,28.5,30.2,43188
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$35,000 - $49,999",30.9,30.1,31.7,55309
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$50,000 - $74,999",32.7,32.0,33.5,59518
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$75,000 or greater",35.8,35.2,36.4,106607
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,Data not reported,30.9,30.0,31.7,55152
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic White,33.2,32.9,33.5,338108
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic Black,27.1,26.1,28.1,33272
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hispanic,25.8,24.9,26.8,26566
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Asian,27.4,25.4,29.5,7706
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hawaiian/Pacific Islander,32.7,26.4,39.5,742
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Male,24.5,24.1,24.9,183641
+2013,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,American Indian/Alaska Native,35.1,32.4,38.0,6621
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,Some college or technical school,31.9,31.3,32.4,122555
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,College graduate,36.9,36.5,37.4,157398
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),18 - 24,46.4,45.3,47.5,23433
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),25 - 34,35.3,34.5,36.1,44078
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),35 - 44,29.5,28.8,30.3,53945
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),45 - 54,26.0,25.4,26.6,76085
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),55 - 64,23.9,23.4,24.5,100372
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),65 or older,21.8,21.4,22.2,146411
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"Less than $15,000",22.9,22.1,23.8,44953
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$15,000 - $24,999",24.9,24.2,25.6,68529
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$25,000 - $34,999",26.2,25.4,27.1,44491
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$35,000 - $49,999",29.4,28.6,30.3,56855
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$50,000 - $74,999",31.6,30.9,32.4,60970
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$75,000 or greater",36.6,36.0,37.2,108992
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,Data not reported,27.6,26.8,28.4,59534
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic White,29.3,29.0,29.6,348892
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic Black,30.6,29.6,31.6,34843
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,American Indian/Alaska Native,31.9,29.3,34.6,6844
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,High school graduate,25.7,25.1,26.2,127180
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,Less than high school,19.2,18.3,20.1,36083
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Total,Total,29.6,29.3,29.9,444324
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,2 or more races,38.2,35.6,40.9,8210
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Gender,Male,34.8,34.3,35.2,181263
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Gender,Female,24.7,24.4,25.1,263061
+2013,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Other,34.1,30.4,38.0,2337
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$75,000 or greater",15.8,15.4,16.2,109913
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,Data not reported,28.9,28.2,29.7,61003
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic White,24.5,24.2,24.8,353068
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic Black,31.2,30.3,32.2,35380
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hispanic,31.3,30.2,32.3,27745
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Asian,23.3,21.5,25.2,8013
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hawaiian/Pacific Islander,25.3,19.9,31.6,781
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,American Indian/Alaska Native,28.1,25.9,30.5,6973
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,2 or more races,22.6,20.4,24.9,8337
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Other,28.5,25.0,32.4,2388
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$50,000 - $74,999",21.9,21.2,22.5,61524
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,High school graduate,31.6,31.1,32.1,129134
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Some college or technical school,23.8,23.4,24.3,124081
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,College graduate,15.4,15.0,15.7,158970
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),18 - 24,18.3,17.4,19.1,23824
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),25 - 34,22.5,21.8,23.3,44720
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),35 - 44,24.9,24.2,25.7,54597
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),45 - 54,27.3,26.6,27.9,76830
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),55 - 64,28.7,28.1,29.3,101411
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),65 or older,33.1,32.6,33.6,148711
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"Less than $15,000",37.1,36.1,38.1,45673
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$15,000 - $24,999",34.7,34.0,35.5,69523
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$25,000 - $34,999",30.8,29.9,31.7,45044
+2013,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$35,000 - $49,999",26.2,25.4,27.0,57413
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Total,Total,28.9,28.6,29.2,425875
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Male,29.0,28.6,29.4,183706
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Female,28.8,28.5,29.2,242169
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Less than high school,34.4,33.4,35.4,32260
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,High school graduate,31.4,30.9,31.9,120826
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Some college or technical school,30.2,29.7,30.7,116243
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,College graduate,21.8,21.4,22.2,155627
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),18 - 24,15.9,15.1,16.7,21699
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),25 - 34,27.0,26.2,27.8,38517
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),35 - 44,32.1,31.4,32.9,49240
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),45 - 54,33.7,33.0,34.3,70884
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),55 - 64,34.2,33.6,34.8,96564
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),65 or older,27.5,27.1,28.0,148971
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"Less than $15,000",35.2,34.2,36.2,39123
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$15,000 - $24,999",32.2,31.5,33.0,62892
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$25,000 - $34,999",31.1,30.2,32.0,41727
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$35,000 - $49,999",30.7,29.9,31.4,54340
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$50,000 - $74,999",29.2,28.5,29.9,59297
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$75,000 or greater",25.1,24.6,25.6,112498
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,Data not reported,24.3,23.5,25.0,55998
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic White,27.8,27.5,28.1,336145
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic Black,38.9,37.9,39.8,32434
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hispanic,32.2,31.2,33.2,25996
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Asian,9.4,8.2,10.8,7813
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hawaiian/Pacific Islander,29.1,23.5,35.3,752
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,American Indian/Alaska Native,33.4,31.2,35.6,6618
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,2 or more races,30.1,28.2,32.1,8036
+2014,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Other,25.8,22.2,29.7,1835
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Total,Total,35.2,34.9,35.5,425875
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Male,41.1,40.6,41.5,183706
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Female,29.2,28.8,29.6,242169
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Less than high school,34.2,33.2,35.2,32260
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,High school graduate,35.0,34.5,35.6,120826
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Some college or technical school,34.7,34.1,35.2,116243
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,College graduate,36.5,36.0,36.9,155627
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),18 - 24,25.1,24.1,26.0,21699
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),25 - 34,32.9,32.1,33.7,38517
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),35 - 44,36.2,35.4,36.9,49240
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),45 - 54,37.3,36.6,37.9,70884
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),55 - 64,37.6,37.0,38.2,96564
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),65 or older,39.0,38.5,39.5,148971
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"Less than $15,000",30.4,29.4,31.4,39123
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$15,000 - $24,999",33.2,32.4,34.0,62892
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$25,000 - $34,999",36.0,35.0,37.0,41727
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$35,000 - $49,999",36.5,35.7,37.3,54340
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$50,000 - $74,999",37.2,36.4,37.9,59297
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$75,000 or greater",37.6,37.0,38.1,112498
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,Data not reported,32.7,31.9,33.5,55998
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic White,35.4,35.1,35.7,336145
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic Black,33.8,32.9,34.7,32434
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hispanic,37.9,36.8,38.9,25996
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Asian,27.3,25.5,29.2,7813
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hawaiian/Pacific Islander,31.9,26.3,38.1,752
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,American Indian/Alaska Native,35.2,32.8,37.7,6618
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,2 or more races,32.2,30.3,34.2,8036
+2014,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Other,32.7,28.9,36.7,1835
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Total,Total,23.7,23.5,24.0,454431
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Less than high school,39.9,38.9,40.8,35244
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,High school graduate,29.6,29.1,30.1,128473
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Some college or technical school,20.5,20.0,20.9,123222
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,College graduate,12.1,11.8,12.4,164001
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),18 - 24,16.2,15.4,17.0,23320
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),25 - 34,19.5,18.8,20.2,42188
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),35 - 44,21.4,20.8,22.1,52960
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),45 - 54,24.5,23.9,25.2,75788
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),55 - 64,26.7,26.1,27.3,103734
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),65 or older,31.2,30.7,31.7,156441
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"Less than $15,000",37.5,36.6,38.5,41219
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$15,000 - $24,999",33.0,32.3,33.7,66040
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$25,000 - $34,999",28.5,27.6,29.4,43382
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$35,000 - $49,999",23.0,22.3,23.7,56515
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$50,000 - $74,999",18.8,18.2,19.4,61524
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$75,000 or greater",11.8,11.5,12.2,116248
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,Data not reported,26.7,26.0,27.4,69503
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic White,21.6,21.3,21.9,355668
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic Black,28.6,27.8,29.5,34911
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hispanic,29.6,28.6,30.5,29281
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Asian,21.4,19.7,23.2,8448
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hawaiian/Pacific Islander,20.8,16.3,26.3,818
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,American Indian/Alaska Native,27.1,25.1,29.3,7052
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,2 or more races,21.1,19.4,22.9,8451
+2014,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Other,23.5,20.3,27.0,2012
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Gender,Male,45.1,44.6,45.6,164930
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),45 - 54,21.3,20.7,21.9,63424
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Other,20.5,17.0,24.4,1546
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Hispanic,21.5,20.7,22.4,25740
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),35 - 44,25.5,24.7,26.2,44916
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),45 - 54,27.6,26.9,28.3,64519
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),55 - 64,28.3,27.8,28.9,89737
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),65 or older,31.3,30.8,31.8,139608
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,College graduate,15.0,14.6,15.3,148522
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hispanic,30.6,29.7,31.6,26410
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),65 or older,34.3,33.8,34.8,135677
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),55 - 64,38.9,38.3,39.5,88903
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),35 - 44,40.5,39.6,41.3,44814
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),25 - 34,41.1,40.2,41.9,36953
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),45 - 54,41.5,40.8,42.2,64124
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Age (years),18 - 24,47.6,46.5,48.7,20580
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,College graduate,32.7,32.2,33.1,147542
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,Some college or technical school,40.6,40.1,41.2,108072
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,Less than high school,44.4,43.4,45.5,28101
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Education,High school graduate,44.9,44.3,45.5,106239
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Gender,Female,35.5,35.1,35.9,226121
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$75,000 or greater",35.9,35.3,36.4,108226
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$50,000 - $74,999",39.6,38.8,40.4,54134
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$35,000 - $49,999",40.2,39.3,41.1,47818
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,Data not reported,40.6,39.8,41.4,61646
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$25,000 - $34,999",41.8,40.8,42.9,35364
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"$15,000 - $24,999",43.2,42.3,44.1,51940
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Income,"Less than $15,000",47.2,46.1,48.3,31923
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Total,Total,40.2,39.9,40.5,391051
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Other,34.2,30.2,38.4,1626
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Hawaiian/Pacific Islander,34.4,28.2,41.2,686
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Asian,37.3,35.3,39.4,8041
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Hispanic,37.8,36.8,38.8,26336
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Non-Hispanic White,40.4,40.0,40.7,306399
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,2 or more races,42.2,39.9,44.4,7251
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,Non-Hispanic Black,43.2,42.2,44.3,29227
+2015,US,National,Fruits and Vegetables,Q018,Percent of adults who report consuming fruit less than one time daily,Race/Ethnicity,American Indian/Alaska Native,45.6,42.9,48.2,5699
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),35 - 44,19.9,19.2,20.5,44250
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),55 - 64,20.7,20.2,21.3,87762
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),25 - 34,21.2,20.5,21.9,36437
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),65 or older,21.4,21.0,21.9,131505
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Age (years),18 - 24,30.1,29.0,31.1,20264
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,College graduate,14.0,13.6,14.3,145633
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,Some college or technical school,20.8,20.3,21.3,106267
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,High school graduate,27.5,27.0,28.0,103717
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Education,Less than high school,30.3,29.4,31.3,26979
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Gender,Female,18.9,18.6,19.3,221807
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Gender,Male,25.4,25.0,25.8,161835
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$75,000 or greater",15.2,14.8,15.7,107141
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$50,000 - $74,999",19.5,18.8,20.2,53608
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$35,000 - $49,999",21.8,21.1,22.6,47110
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$25,000 - $34,999",24.3,23.4,25.3,34768
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,Data not reported,24.7,24.0,25.5,59085
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"$15,000 - $24,999",28.0,27.2,28.8,50818
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Income,"Less than $15,000",31.7,30.7,32.8,31112
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Total,Total,22.1,21.8,22.3,383642
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Hawaiian/Pacific Islander,17.3,13.3,22.3,677
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Asian,19.2,17.5,21.0,7848
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Non-Hispanic White,20.2,19.9,20.4,300816
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,2 or more races,21.8,19.9,23.7,7123
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,American Indian/Alaska Native,25.8,23.6,28.1,5575
+2015,US,National,Fruits and Vegetables,Q019,Percent of adults who report consuming vegetables less than one time daily,Race/Ethnicity,Non-Hispanic Black,35.1,34.0,36.1,28745
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),35 - 44,48.5,47.6,49.3,43687
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),25 - 34,49.4,48.5,50.2,36024
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),45 - 54,49.5,48.8,50.3,62039
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),55 - 64,50.8,50.1,51.5,86017
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),18 - 24,53.4,52.3,54.5,20204
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),65 or older,54.0,53.4,54.5,133512
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Less than high school,38.6,37.6,39.7,27461
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,High school graduate,46.9,46.3,47.5,103862
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Some college or technical school,52.5,51.9,53.1,105337
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,College graduate,59.4,58.9,59.9,143919
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Female,50.1,49.6,50.5,219988
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Male,51.8,51.3,52.3,161495
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"Less than $15,000",41.7,40.6,42.9,31128
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$15,000 - $24,999",44.3,43.4,45.2,50745
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$25,000 - $34,999",47.1,46.0,48.2,34646
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,Data not reported,48.4,47.6,49.2,58968
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$35,000 - $49,999",50.5,49.5,51.4,46819
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$50,000 - $74,999",52.8,52.0,53.7,53156
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$75,000 or greater",58.9,58.4,59.5,106021
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Total,Total,50.9,50.6,51.2,381483
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic Black,43.9,42.8,45.0,28573
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hispanic,44.7,43.7,45.8,25613
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,College graduate,37.9,37.4,38.4,146748
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,American Indian/Alaska Native,50.6,48.0,53.3,5547
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Asian,51.3,49.2,53.4,7783
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic White,53.4,53.1,53.7,299531
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,2 or more races,53.9,51.6,56.2,7027
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Other,56.1,51.7,60.5,1567
+2015,US,National,Physical Activity,Q043,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hawaiian/Pacific Islander,61.1,53.7,68.0,673
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),55 - 64,17.0,16.5,17.5,85255
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),65 or older,17.0,16.6,17.5,131712
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),45 - 54,18.6,18.1,19.2,61491
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),35 - 44,20.0,19.4,20.7,43257
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),25 - 34,23.4,22.7,24.1,35614
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Age (years),18 - 24,29.9,28.9,31.0,19924
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,Less than high school,12.3,11.6,13.2,26995
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,High school graduate,17.0,16.5,17.4,102491
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,Some college or technical school,21.6,21.1,22.1,104219
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Education,College graduate,26.9,26.5,27.3,142681
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Gender,Female,18.1,17.8,18.4,217571
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Gender,Male,23.0,22.6,23.4,159682
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"Less than $15,000",13.8,13.0,14.6,30657
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$15,000 - $24,999",15.9,15.2,16.5,50080
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$25,000 - $34,999",17.7,16.8,18.5,34266
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,Data not reported,18.7,18.0,19.3,57850
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$35,000 - $49,999",20.0,19.3,20.8,46367
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$50,000 - $74,999",21.5,20.8,22.2,52721
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Income,"$75,000 or greater",26.5,26.0,27.0,105312
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Total,Total,20.5,20.2,20.8,377253
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hispanic,18.5,17.6,19.3,25300
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Gender,Female,26.1,25.7,26.4,225899
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Asian,20.3,18.7,22.0,7694
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic Black,20.3,19.4,21.1,28145
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic White,20.9,20.6,21.2,296471
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,American Indian/Alaska Native,22.1,19.9,24.4,5464
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,2 or more races,24.2,22.2,26.4,6945
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Other,25.4,21.3,30.0,1538
+2015,US,National,Physical Activity,Q044,Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hawaiian/Pacific Islander,38.5,31.3,46.2,664
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),35 - 44,27.1,26.4,27.9,43463
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),25 - 34,27.2,26.5,28.0,35829
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),45 - 54,29.6,28.9,30.3,61732
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),18 - 24,31.0,30.0,32.0,20090
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),55 - 64,31.9,31.3,32.5,85542
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Age (years),65 or older,39.6,39.0,40.1,132200
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Less than high school,24.6,23.7,25.6,27269
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,High school graduate,30.2,29.6,30.7,103058
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,Some college or technical school,32.2,31.7,32.7,104570
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Education,College graduate,34.8,34.4,35.3,143065
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Female,30.1,29.7,30.5,218332
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Gender,Male,32.6,32.2,33.0,160524
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"Less than $15,000",26.6,25.6,27.6,30904
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$15,000 - $24,999",28.2,27.4,29.0,50388
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$25,000 - $34,999",29.4,28.5,30.4,34398
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,Data not reported,30.6,29.9,31.4,58280
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$35,000 - $49,999",31.5,30.6,32.3,46520
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$50,000 - $74,999",32.2,31.4,33.0,52872
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Income,"$75,000 or greater",34.9,34.3,35.4,105494
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Total,Total,31.3,31.0,31.6,378856
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hispanic,25.6,24.7,26.5,25483
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Gender,Male,35.1,34.6,35.5,164757
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic Black,26.5,25.5,27.4,28396
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Asian,27.4,25.5,29.3,7744
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Non-Hispanic White,33.5,33.2,33.9,297412
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,American Indian/Alaska Native,34.2,31.7,36.8,5508
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,2 or more races,35.5,33.3,37.9,6985
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Other,37.2,32.8,41.8,1551
+2015,US,National,Physical Activity,Q045,Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination),Race/Ethnicity,Hawaiian/Pacific Islander,39.1,32.2,46.5,669
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),65 or older,23.2,22.8,23.7,137258
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),55 - 64,24.1,23.5,24.6,88671
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),45 - 54,26.8,26.2,27.4,63677
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),35 - 44,30.6,29.8,31.3,44271
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),25 - 34,37.1,36.2,37.9,36389
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Age (years),18 - 24,46.6,45.5,47.7,20390
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,Less than high school,20.3,19.4,21.3,28409
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,High school graduate,26.0,25.5,26.6,106597
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Education,Some college or technical school,32.3,31.7,32.8,107739
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"Less than $15,000",22.6,21.6,23.5,31931
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$15,000 - $24,999",24.8,24.1,25.6,51746
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$25,000 - $34,999",27.5,26.5,28.4,35278
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,Data not reported,28.1,27.4,28.8,62994
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$35,000 - $49,999",29.9,29.0,30.8,47545
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$50,000 - $74,999",32.0,31.2,32.8,53836
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Income,"$75,000 or greater",37.5,36.9,38.0,107326
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Total,Total,30.4,30.1,30.7,390656
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hispanic,28.7,27.7,29.6,25955
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic White,30.2,29.9,30.6,306252
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,American Indian/Alaska Native,31.5,29.1,33.9,5698
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Non-Hispanic Black,31.8,30.8,32.8,29470
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Asian,32.2,30.3,34.1,7932
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Other,35.5,31.2,40.0,1615
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,2 or more races,36.7,34.4,38.9,7183
+2015,US,National,Physical Activity,Q046,Percent of adults who engage in muscle-strengthening activities on 2 or more days a week,Race/Ethnicity,Hawaiian/Pacific Islander,49.6,42.2,57.0,680
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),18 - 24,17.4,16.6,18.2,20825
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),25 - 34,21.8,21.1,22.5,37044
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Some college or technical school,23.8,23.3,24.3,109309
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,High school graduate,31.7,31.1,32.2,108516
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Less than high school,40.1,39.1,41.1,29082
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Male,24.6,24.2,25.0,167357
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Female,27.0,26.7,27.4,229292
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$75,000 or greater",16.2,15.7,16.6,108405
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$50,000 - $74,999",22.8,22.1,23.5,54449
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$35,000 - $49,999",26.5,25.7,27.3,48158
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,Data not reported,28.7,28.0,29.4,64633
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$25,000 - $34,999",30.7,29.7,31.7,35783
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$15,000 - $24,999",34.0,33.2,34.8,52626
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"Less than $15,000",37.1,36.0,38.1,32595
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Total,Total,25.9,25.6,26.1,396649
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hawaiian/Pacific Islander,18.3,13.7,24.1,694
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Asian,20.0,18.5,21.7,8071
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,2 or more races,22.7,20.9,24.6,7306
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Other,23.2,19.9,26.8,1662
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic White,24.3,24.0,24.6,310504
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,American Indian/Alaska Native,29.7,27.4,32.2,5823
+2015,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic Black,31.1,30.1,32.1,30090
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),45 - 54,34.0,33.3,34.7,64418
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),18 - 24,16.7,15.9,17.6,21539
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),25 - 34,26.7,25.9,27.4,37389
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),65 or older,27.6,27.1,28.0,141064
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),35 - 44,32.1,31.3,32.8,45319
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),55 - 64,33.4,32.7,34.0,88587
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,College graduate,21.7,21.3,22.1,148030
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Some college or technical school,30.2,29.7,30.7,109147
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,High school graduate,31.7,31.2,32.2,110951
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Less than high school,34.0,33.1,35.0,29309
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Female,28.6,28.2,29.0,221909
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Male,29.1,28.7,29.5,176407
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$75,000 or greater",24.6,24.2,25.1,109789
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,Data not reported,24.7,24.0,25.4,60962
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$50,000 - $74,999",29.9,29.1,30.6,54950
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$35,000 - $49,999",30.6,29.8,31.4,48843
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$25,000 - $34,999",32.1,31.1,33.0,36483
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$15,000 - $24,999",33.2,32.4,34.0,53993
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"Less than $15,000",34.8,33.8,35.8,33296
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic White,27.9,27.6,28.2,311093
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,2 or more races,28.9,27.0,31.0,7409
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hispanic,32.2,31.2,33.1,26243
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hawaiian/Pacific Islander,32.6,26.3,39.7,738
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,American Indian/Alaska Native,36.0,33.6,38.5,6040
+2015,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic Black,37.7,36.7,38.7,31217
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),18 - 24,25.2,24.3,26.1,21539
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),25 - 34,34.2,33.4,35.0,37389
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),35 - 44,36.3,35.5,37.1,45319
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),45 - 54,37.5,36.8,38.2,64418
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),55 - 64,38.6,38.0,39.3,88587
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),65 or older,39.1,38.6,39.6,141064
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,High school graduate,34.9,34.4,35.5,110951
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Some college or technical school,35.1,34.6,35.7,109147
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Less than high school,35.8,34.8,36.8,29309
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,College graduate,37.1,36.6,37.6,148030
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Female,29.8,29.4,30.2,221909
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Male,41.4,41.0,41.9,176407
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"Less than $15,000",30.6,29.6,31.6,33296
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,Data not reported,32.8,32.0,33.5,60962
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$15,000 - $24,999",34.1,33.2,34.9,53993
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$25,000 - $34,999",35.2,34.2,36.2,36483
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$50,000 - $74,999",36.8,36.0,37.6,54950
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$35,000 - $49,999",36.9,36.1,37.8,48843
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$75,000 or greater",38.9,38.3,39.4,109789
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Total,Total,35.7,35.4,36.0,398316
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Asian,32.5,30.7,34.5,8324
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Other,33.2,29.3,37.3,1691
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,2 or more races,33.6,31.5,35.7,7409
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic Black,34.8,33.8,35.8,31217
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,American Indian/Alaska Native,35.2,32.7,37.7,6040
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic White,35.5,35.2,35.8,311093
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hawaiian/Pacific Islander,37.2,30.6,44.4,738
+2015,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hispanic,38.2,37.2,39.3,26243
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Total,Total,35.2,34.9,35.5,438479
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Male,41.0,40.6,41.5,198440
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Gender,Female,29.3,28.9,29.7,240000
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Less than high school,34.7,33.6,35.7,32325
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,High school graduate,34.2,33.7,34.8,123241
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,Some college or technical school,35.1,34.5,35.6,120735
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Education,College graduate,36.8,36.3,37.3,161309
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),18 - 24,25.5,24.6,26.4,23734
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),25 - 34,33.5,32.7,34.3,42706
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),35 - 44,35.7,34.9,36.5,48951
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),45 - 54,37.1,36.4,37.8,68854
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),55 - 64,37.5,36.9,38.2,96566
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Age (years),65 or older,39.0,38.4,39.5,157668
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"Less than $15,000",30.3,29.3,31.3,36639
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$15,000 - $24,999",33.2,32.4,34.0,62605
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$25,000 - $34,999",35.5,34.5,36.6,40914
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$35,000 - $49,999",34.9,34.1,35.8,54639
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$50,000 - $74,999",37.1,36.3,37.9,61211
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,"$75,000 or greater",38.2,37.6,38.7,120901
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Income,Data not reported,32.7,31.9,33.5,61570
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic White,35.5,35.2,35.8,341192
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Non-Hispanic Black,33.7,32.7,34.6,35091
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hispanic,36.8,35.8,37.8,28666
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Asian,31.5,29.7,33.4,8971
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Hawaiian/Pacific Islander,30.6,25.3,36.4,840
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,American Indian/Alaska Native,32.4,30.2,34.7,6630
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,2 or more races,31.8,29.5,34.2,8622
+2016,US,National,Obesity / Weight Status,Q037,Percent of adults aged 18 years and older who have an overweight classification,Race/Ethnicity,Other,37.1,32.9,41.5,1891
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Total,Total,29.6,29.3,29.8,438479
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Male,29.6,29.2,30.0,198440
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Gender,Female,29.5,29.1,29.9,240000
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Less than high school,35.5,34.5,36.5,32325
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,High school graduate,32.3,31.8,32.8,123241
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,Some college or technical school,31.0,30.5,31.5,120735
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Education,College graduate,22.2,21.9,22.6,161309
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),18 - 24,17.3,16.5,18.1,23734
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),25 - 34,27.2,26.5,27.9,42706
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),35 - 44,33.1,32.3,33.8,48951
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),45 - 54,35.1,34.4,35.8,68854
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),55 - 64,34.2,33.6,34.8,96566
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Age (years),65 or older,28.0,27.5,28.5,157668
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"Less than $15,000",35.4,34.4,36.4,36639
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$15,000 - $24,999",33.4,32.6,34.1,62605
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$25,000 - $34,999",31.9,30.9,32.8,40914
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$35,000 - $49,999",32.0,31.2,32.8,54639
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$50,000 - $74,999",31.1,30.3,31.8,61211
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,"$75,000 or greater",25.4,24.9,25.9,120901
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Income,Data not reported,25.5,24.8,26.2,61570
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic White,28.6,28.3,28.9,341192
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Non-Hispanic Black,38.3,37.4,39.3,35091
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hispanic,33.1,32.1,34.1,28666
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Asian,9.8,8.6,11.0,8971
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Hawaiian/Pacific Islander,30.6,25.2,36.7,840
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,American Indian/Alaska Native,38.1,35.7,40.4,6630
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,2 or more races,31.0,29.0,33.1,8622
+2016,US,National,Obesity / Weight Status,Q036,Percent of adults aged 18 years and older who have obesity,Race/Ethnicity,Other,26.1,22.5,29.9,1891
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Total,Total,24.2,24.0,24.5,476876
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Male,21.9,21.6,22.3,206867
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Gender,Female,26.4,26.0,26.7,269949
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Less than high school,42.3,41.4,43.3,36255
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,High school graduate,29.9,29.4,30.4,134026
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,Some college or technical school,21.3,20.9,21.7,131104
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Education,College graduate,12.3,12.0,12.6,173808
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),18 - 24,15.4,14.7,16.1,25993
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),25 - 34,19.2,18.6,19.9,47446
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),35 - 44,21.7,21.1,22.4,53721
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),45 - 54,25.0,24.4,25.6,75618
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),55 - 64,28.3,27.7,28.9,105374
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Age (years),65 or older,32.2,31.6,32.7,168724
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"Less than $15,000",40.0,38.9,41.0,39155
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$15,000 - $24,999",34.2,33.5,35.0,66757
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$25,000 - $34,999",29.2,28.3,30.1,43219
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$35,000 - $49,999",24.6,23.9,25.4,57546
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$50,000 - $74,999",19.2,18.6,19.9,64313
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,"$75,000 or greater",12.4,12.0,12.8,126286
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Income,Data not reported,27.7,27.1,28.4,79600
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic White,22.1,21.9,22.4,367166
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Non-Hispanic Black,29.5,28.7,30.4,38634
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hispanic,30.1,29.2,31.0,33156
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Asian,19.8,18.3,21.4,9944
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Hawaiian/Pacific Islander,17.0,13.4,21.3,918
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,American Indian/Alaska Native,26.5,24.7,28.5,7211
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,2 or more races,21.6,20.0,23.4,9202
+2016,US,National,Physical Activity,Q047,Percent of adults who engage in no leisure-time physical activity,Race/Ethnicity,Other,23.4,20.3,26.9,2129
