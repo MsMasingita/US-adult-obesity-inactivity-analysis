@@ -61,9 +61,9 @@ ORDER BY national_rank;
 SELECT
     strat_group AS income_bracket,
     ROUND(AVG(prevalence_pct), 2) AS avg_obesity_pct,
-    ROUND(MIN(prevalence_pct), 1) AS lowest_state_pct,
-    ROUND(MAX(prevalence_pct), 1) AS highest_state_pct,
-    COUNT(DISTINCT state_abbr) AS states_reporting
+    ROUND(MIN(prevalence_pct), 1) AS lowest_geographic_area_pct,
+    ROUND(MAX(prevalence_pct), 1) AS highest_geographic_area_pct,
+    COUNT(DISTINCT state_abbr) AS geographic_areas_reporting
 FROM state_health_metrics
 WHERE question_id = 'Q036'
   AND year = 2016
