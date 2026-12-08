@@ -1,4 +1,4 @@
--- Query 1: Indicator coverage across states (uses INNER JOIN)
+-- Query 1: Indicator coverage across states and territories (uses INNER JOIN)
 SELECT
     i.question_id,
     i.health_class,
@@ -12,7 +12,7 @@ GROUP BY i.question_id, i.health_class, i.question
 ORDER BY i.health_class, i.question_id;
 
 
--- Query 2: Annual unweighted state/territory average obesity trend with year-over-year change (uses LAG window function)
+-- Query 2: National state average obesity trend with year-over-year change (uses LAG window function)
 SELECT
     year,
     ROUND(AVG(prevalence_pct), 2) AS avg_obesity_pct,
