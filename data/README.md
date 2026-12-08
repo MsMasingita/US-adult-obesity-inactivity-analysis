@@ -4,7 +4,7 @@
 - **Dataset:** Nutrition, Physical Activity, and Obesity - Behavioral Risk Factor Surveillance System (BRFSS)
 - **Publisher:** Centers for Disease Control and Prevention (CDC), National Center for Chronic Disease Prevention and Health Promotion
 - **Source URL:** https://data.cdc.gov/Nutrition-Physical-Activity-and-Obesity/Nutrition-Physical-Activity-and-Obesity-Behavioral/hn4x-zwk7
-- **Licence:** Public Domain / U.S. Government Open Data (CC0 1.0 Universal)
+- **Licence:** Public Domain (as identified in the CDC dataset metadata)
 - **Date Accessed:** November 2026
 - **Coverage:** Survey years 2011 to 2016 across 54 U.S. states and territories (`47,338` cleaned rows across 9 nutrition, physical activity, and obesity indicators)
 
@@ -26,8 +26,8 @@
   - `sample_size` (integer): Number of survey respondents in that group
 
 ## Raw Data and Reproducibility
-- To rerun the cleaning script from the raw CDC export, download the CSV from the CDC Data Portal link above and save it in `data/raw/` before running `notebooks/01_cleaning.ipynb`.
-- Because the cleaned file (`data/clean_state_health.csv`) is already stored in this folder, `notebooks/02_eda.ipynb` and `notebooks/03_analysis.ipynb` can run directly without downloading anything extra.
+- To rerun the cleaning script from the raw CDC export, download the CSV from the CDC Data Portal link above and save it as `data/cdc_obesity.csv` before running `notebooks/01_cleaning.ipynb`.
+- Run `notebooks/01_cleaning.ipynb` first. It generates the cleaned CSV files and creates `data/public_health.db`, including the `state_health_metrics` table. Notebooks `02_eda.ipynb` and `03_analysis.ipynb` then use this SQLite database and should be run after notebook 01.
 
 ## Ethics and Privacy Statement
 - **Personal and Sensitive Fields:** The BRFSS public dataset includes demographic breakdown fields (`Gender`, `Age (years)`, `Race/Ethnicity`, `Income`, and `Education`) along with state and territory names (`state_abbr`, `state_name`). It does not contain any direct personally identifiable information (PII) such as names, phone numbers, street addresses, ID numbers, or individual respondent IDs.
