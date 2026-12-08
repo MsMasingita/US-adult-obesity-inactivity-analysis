@@ -9,7 +9,7 @@ The goal of this analysis was to track how adult obesity (`Q036`) and physical i
 
 - **Dataset:** CDC Nutrition, Physical Activity, and Obesity - BRFSS (2011–2016), covering 47,338 cleaned state-level records (representing 2,661,894 cumulative survey observations for overall adult obesity totals).
 - **Tools:** Python (`pandas`, `matplotlib`, `seaborn`, `scipy`), SQLite, Microsoft Excel, and Looker Studio.
-- **Live Dashboard:** [View Interactive Looker Studio Dashboard] https://datastudio.google.com/reporting/12d4cde0-dccc-45d2-8718-698fd7c5477a)
+- **Live Dashboard:** [View Interactive Looker Studio Dashboard] (https://datastudio.google.com/reporting/12d4cde0-dccc-45d2-8718-698fd7c5477a)
 
 ## Main Findings
 - **Adult obesity increased steadily:** Across all 54 states and territories, the unweighted average for adult obesity rose every year from 27.59% in 2011 to 29.83% in 2016 (+2.24 percentage points), with a six-year average of 28.75%.
