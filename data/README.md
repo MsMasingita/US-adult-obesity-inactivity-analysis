@@ -10,7 +10,7 @@
 
 ## Table Grain and Fields Used
 - **Grain:** Each row represents one state-level prevalence estimate for a specific `year`, `state_abbr`, `question_id`, `strat_category`, and `strat_group`.
-- **Aggregation Note:** Because `strat_category` splits the same population into overlapping groups (`Total`, `Gender`, `Age (years)`, `Education`, `Income`, and `Race/Ethnicity`), state and yearly summaries must filter to `strat_category = 'Total'` so respondents are not counted more than once.
+- **Aggregation Note:** Because `strat_category` separates estimates for the total population and demographic subgroups (`Total`, `Gender`, `Age (years)`, `Education`, `Income`, and `Race/Ethnicity`), state and yearly summaries of overall prevalence must filter to `strat_category = 'Total'` to avoid mixing overall estimates with subgroup estimates.
 - **Columns in `data/clean_state_health.csv`:**
   - `year` (integer): Survey year (2011 to 2016)
   - `state_abbr` (string): Two-letter U.S. state or territory code
