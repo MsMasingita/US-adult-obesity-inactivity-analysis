@@ -1,7 +1,7 @@
 # Executive Summary: U.S. Adult Obesity, Physical Inactivity, and Income Gaps (2011-2016)
 
 **Prepared by:** Louisa Mkhabela  
-**Data Source:** CDC Behavioral Risk Factor Surveillance System (BRFSS), 2011–2016  
+**Data Source:** CDC Behavioral Risk Factor Surveillance System (BRFSS), 2011-2016  
 
 ## Background and Purpose
 Adult obesity increases the risk of type 2 diabetes, heart disease, and high blood pressure, creating heavy treatment costs for state health departments. Because state health budgets are limited, officials need to know which states and income groups carry the highest obesity burden before deciding where to fund prevention programs. For this project, I analyzed 47,338 cleaned state-level survey records from the CDC Behavioral Risk Factor Surveillance System (BRFSS) across 54 U.S. states and territories from 2011 to 2016. The analysis focused on five practical questions: how adult obesity changed between 2011 and 2016, which states had the highest six-year average obesity rates, how closely physical inactivity tracked with obesity, and how obesity differed by household income and education.
